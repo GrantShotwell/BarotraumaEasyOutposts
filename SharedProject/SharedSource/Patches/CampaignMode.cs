@@ -26,8 +26,8 @@ partial class CampaignMode_DoCharacterWait {
 			yield break;
 		}
 
-		var waitOrder = OrderPrefab.Prefabs["wait"].CreateInstance(OrderPrefab.OrderTargetType.Entity);
-		humanAI.SetForcedOrder(waitOrder);
+		var forcedOrder = OrderPrefab.Prefabs["wait"].CreateInstance(OrderPrefab.OrderTargetType.Entity);
+		humanAI.SetForcedOrder(forcedOrder);
 		var waitObjective = humanAI.ObjectiveManager.ForcedOrder;
 		humanAI.FaceTarget(interactor);
 

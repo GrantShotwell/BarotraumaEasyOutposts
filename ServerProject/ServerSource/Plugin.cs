@@ -1,4 +1,4 @@
-﻿using Barotrauma;
+﻿using Barotrauma.LuaCs;
 
 namespace BarotraumaEasyOutposts;
 

@@ -1,32 +1,31 @@
-This is a project template for making plugin-powered ContentPackages for LuaCsForBarotrauma. For more details,
-visit the Wiki.
+# Barotrauma: Easy Outposts
 
+This is a C# mod for Barotrauma that aims to make interacting with outposts require less walking.
 
-Quick Start Steps:
+## Development
 
-1. Download the Libraries and place them in /Refs as shown below.
+1. Download "luacsforbarotrauma_refs.zip" from LuaCsForBarotrauma releases: https://github.com/evilfactory/LuaCsForBarotrauma/releases 
 
-- The libraries for this project must be downloaded separately. They can be found in the LuaCsForBarotrauma Steam Workshop
-folder under the subfolder "Publicized". Just copy the ones listed below into "/Refs". 
-- The file-folder structure should match the following:
+- Instructions from the mod template: https://github.com/Luatrauma/LuaCsModTemplate/blob/master/README.md
+- The file-folder structure should look like the following:
 
 ```
-./Linux/Barotrauma.dll
-./Linux/DedicatedServer.dll
-./Windows/Barotrauma.dll
-./Windows/DedicatedServer.dll
-./OSX/Barotrauma.dll
-./OSX/DedicatedServer.dll
-./0Harmony.dll
-./Farseer.NetStandard.dll
-./Lidgren.NetStandard.dll
-./Mono.Cecil.dll
-./MonoGame.Framework.Linux.NetStandard.dll
-./MonoGame.Framework.MacOS.NetStandard.dll
-./MonoGame.Framework.Windows.NetStandard.dll
-./MonoMod.Common.dll
-./MoonSharp.Interpreter.dll
-./XNATypes.dll
+./Refs/Linux/Barotrauma.dll
+./Refs/Linux/DedicatedServer.dll
+./Refs/Windows/Barotrauma.dll
+./Refs/Windows/DedicatedServer.dll
+./Refs/OSX/Barotrauma.dll
+./Refs/OSX/DedicatedServer.dll
+./Refs/0Harmony.dll
+./Refs/Farseer.NetStandard.dll
+./Refs/Lidgren.NetStandard.dll
+./Refs/Mono.Cecil.dll
+./Refs/MonoGame.Framework.Linux.NetStandard.dll
+./Refs/MonoGame.Framework.MacOS.NetStandard.dll
+./Refs/MonoGame.Framework.Windows.NetStandard.dll
+./Refs/MonoMod.Common.dll
+./Refs/MoonSharp.Interpreter.dll
+./Refs/XNATypes.dll
 ```
 
 You need to edit the Build.props file: 

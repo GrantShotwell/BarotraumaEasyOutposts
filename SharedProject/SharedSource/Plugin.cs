@@ -1,11 +1,11 @@
 ﻿using Barotrauma;
+using Barotrauma.LuaCs;
 using HarmonyLib;
-using System.Runtime.CompilerServices;
 
 // 'Barotrauma' makes client-side work.
-[assembly: IgnoresAccessChecksTo("Barotrauma")]
+[assembly: System.Runtime.CompilerServices.IgnoresAccessChecksTo("Barotrauma")]
 // 'DedicatedServer' makes server-side work.
-[assembly: IgnoresAccessChecksTo("DedicatedServer")]
+[assembly: System.Runtime.CompilerServices.IgnoresAccessChecksTo("DedicatedServer")]
 
 namespace BarotraumaEasyOutposts;
 
@@ -40,7 +40,7 @@ public partial class Plugin : IAssemblyPlugin {
 	}
 
 	public void Dispose() {
-		this._harmony?.UnpatchAll();
+		this._harmony?.UnpatchSelf();
 	}
 
 }
