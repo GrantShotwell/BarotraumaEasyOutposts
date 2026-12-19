@@ -9,7 +9,7 @@ Instructions from the mod template: https://github.com/Luatrauma/LuaCsModTemplat
 To update the mod, follow the steps below:
 
  1. Run `dotnet restore` to update Barotrauma references.
- 2. Go through the "Patches" folder of each project in this mod and compare with the original vanilla code that is being patched. Viewing decompiled vanilla code works (remember to decompile with different profiles: shared/client), or you can view the quick links below.
+ 2. Go through the "Patches" folder of each project in this mod and compare with the original vanilla code that is being patched. Viewing decompiled vanilla code works (remember to decompile with different profiles: server/client), or you can view the quick links below.
     - [CampaignMode.cs (Shared)](https://github.com/FakeFishGames/Barotrauma/blob/master/Barotrauma/BarotraumaShared/SharedSource/GameSession/GameModes/CampaignMode.cs)
     - [CharacterHUD.cs (Client)](https://github.com/FakeFishGames/Barotrauma/blob/master/Barotrauma/BarotraumaClient/ClientSource/Characters/CharacterHUD.cs)
     - [Character.cs (Shared)](https://github.com/FakeFishGames/Barotrauma/blob/master/Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs)
