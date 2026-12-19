@@ -22,38 +22,10 @@
     <DefineConstants>TRACETRACE;SERVER;WINDOWS</DefineConstants>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Reference Include="0Harmony">
-      <HintPath>..\Refs\0Harmony.dll</HintPath>
-    </Reference>
-    <Reference Include="BarotraumaCore">
-      <HintPath>D:\SteamLibrary\steamapps\common\Barotrauma\BarotraumaCore.dll</HintPath>
-    </Reference>
-    <Reference Include="DedicatedServer">
-      <HintPath>..\Refs\Windows\DedicatedServer.dll</HintPath>
-    </Reference>
-    <Reference Include="Farseer.NetStandard">
-      <HintPath>..\Refs\Farseer.NetStandard.dll</HintPath>
-    </Reference>
-    <Reference Include="Lidgren.NetStandard">
-      <HintPath>..\Refs\Lidgren.NetStandard.dll</HintPath>
-    </Reference>
-    <Reference Include="Mono.Cecil">
-      <HintPath>..\Refs\Mono.Cecil.dll</HintPath>
-    </Reference>
-    <Reference Include="MonoGame.Framework.Windows.NetStandard">
-      <HintPath>..\Refs\MonoGame.Framework.Windows.NetStandard.dll</HintPath>
-    </Reference>
-    <Reference Include="MonoMod.Common">
-      <HintPath>..\Refs\MonoMod.Utils.dll</HintPath>
-    </Reference>
-    <Reference Include="MoonSharp.Interpreter">
-      <HintPath>..\Refs\MoonSharp.Interpreter.dll</HintPath>
-    </Reference>
-    <Reference Include="XNATypes">
-      <HintPath>..\Refs\XNATypes.dll</HintPath>
-    </Reference>
-  </ItemGroup>
+  <PropertyGroup>
+    <PlatformName>Windows</PlatformName>
+    <BuildTarget>Server</BuildTarget>
+  </PropertyGroup>
 
   <PropertyGroup>
     <RootNamespace>$(SolutionName.Replace(" ", "_"))</RootNamespace>
